@@ -3,26 +3,6 @@ window.BENCHMARK_DATA = {
   "entries": {
     "Analysis of GH-17685-0": [
       {
-        "timestamp": "2026-08-13 14:51:41.751526",
-        "benches": [
-          {
-            "name": "Slicing time",
-            "unit": "s",
-            "value": 6.746
-          },
-          {
-            "name": "Print time",
-            "unit": "s",
-            "value": 37994
-          },
-          {
-            "name": "Buffer overflows",
-            "unit": "#",
-            "value": 32191
-          }
-        ]
-      },
-      {
         "timestamp": "2026-08-13 23:52:30.660388",
         "benches": [
           {
@@ -2594,6 +2574,36 @@ window.BENCHMARK_DATA = {
             "name": "GCode file size",
             "unit": "MB",
             "value": 19.8
+          }
+        ]
+      },
+      {
+        "timestamp": "2026-11-30 23:50",
+        "benches": [
+          {
+            "name": "Slicing time",
+            "unit": "s",
+            "value": 7.25
+          },
+          {
+            "name": "Maximum RAM usage",
+            "unit": "MB",
+            "value": 306.36
+          },
+          {
+            "name": "Print time",
+            "unit": "s",
+            "value": 37181
+          },
+          {
+            "name": "Buffer overflows",
+            "unit": "#",
+            "value": 0
+          },
+          {
+            "name": "GCode file size",
+            "unit": "MB",
+            "value": 19.69
           }
         ]
       }

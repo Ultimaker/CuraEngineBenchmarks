@@ -3,26 +3,6 @@ window.BENCHMARK_DATA = {
   "entries": {
     "Analysis of UMDLL_TRANSFERT": [
       {
-        "timestamp": "2026-07-17 14:49:30.556669",
-        "benches": [
-          {
-            "name": "Slicing time",
-            "unit": "s",
-            "value": 90.52
-          },
-          {
-            "name": "Print time",
-            "unit": "s",
-            "value": 56862
-          },
-          {
-            "name": "Buffer overflows",
-            "unit": "#",
-            "value": 2034935
-          }
-        ]
-      },
-      {
         "timestamp": "2026-08-10 16:36:48.286591",
         "benches": [
           {
@@ -2559,6 +2539,36 @@ window.BENCHMARK_DATA = {
             "name": "Buffer overflows",
             "unit": "#",
             "value": 2277479
+          },
+          {
+            "name": "GCode file size",
+            "unit": "MB",
+            "value": 173.29
+          }
+        ]
+      },
+      {
+        "timestamp": "2026-12-01 00:34",
+        "benches": [
+          {
+            "name": "Slicing time",
+            "unit": "s",
+            "value": 200.55
+          },
+          {
+            "name": "Maximum RAM usage",
+            "unit": "MB",
+            "value": 1315.27
+          },
+          {
+            "name": "Print time",
+            "unit": "s",
+            "value": 84161
+          },
+          {
+            "name": "Buffer overflows",
+            "unit": "#",
+            "value": 2277475
           },
           {
             "name": "GCode file size",

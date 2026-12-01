@@ -3,26 +3,6 @@ window.BENCHMARK_DATA = {
   "entries": {
     "Analysis of UMS5_B1_1 Tool holder v2_Grip-Surface_amp0p50": [
       {
-        "timestamp": "2026-08-15 00:17:59.203318",
-        "benches": [
-          {
-            "name": "Slicing time",
-            "unit": "s",
-            "value": 214.337
-          },
-          {
-            "name": "Print time",
-            "unit": "s",
-            "value": 23297
-          },
-          {
-            "name": "Buffer overflows",
-            "unit": "#",
-            "value": 287808
-          }
-        ]
-      },
-      {
         "timestamp": "2026-08-16 00:15:52.417062",
         "benches": [
           {
@@ -2604,6 +2584,36 @@ window.BENCHMARK_DATA = {
             "name": "Print time",
             "unit": "s",
             "value": 22411
+          },
+          {
+            "name": "Buffer overflows",
+            "unit": "#",
+            "value": 0
+          },
+          {
+            "name": "GCode file size",
+            "unit": "MB",
+            "value": 17.21
+          }
+        ]
+      },
+      {
+        "timestamp": "2026-12-01 01:31",
+        "benches": [
+          {
+            "name": "Slicing time",
+            "unit": "s",
+            "value": 258.58
+          },
+          {
+            "name": "Maximum RAM usage",
+            "unit": "MB",
+            "value": 406.16
+          },
+          {
+            "name": "Print time",
+            "unit": "s",
+            "value": 22410
           },
           {
             "name": "Buffer overflows",
