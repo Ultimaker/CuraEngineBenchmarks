@@ -3,26 +3,6 @@ window.BENCHMARK_DATA = {
   "entries": {
     "Analysis of GH-16754-0": [
       {
-        "timestamp": "2026-08-13 23:20:30.044453",
-        "benches": [
-          {
-            "name": "Slicing time",
-            "unit": "s",
-            "value": 2.731
-          },
-          {
-            "name": "Print time",
-            "unit": "s",
-            "value": 7394
-          },
-          {
-            "name": "Buffer overflows",
-            "unit": "#",
-            "value": 5434
-          }
-        ]
-      },
-      {
         "timestamp": "2026-08-14 23:09:44.771534",
         "benches": [
           {
@@ -2589,6 +2569,36 @@ window.BENCHMARK_DATA = {
             "name": "Maximum RAM usage",
             "unit": "MB",
             "value": 192.57
+          },
+          {
+            "name": "Print time",
+            "unit": "s",
+            "value": 7359
+          },
+          {
+            "name": "Buffer overflows",
+            "unit": "#",
+            "value": 0
+          },
+          {
+            "name": "GCode file size",
+            "unit": "MB",
+            "value": 4.56
+          }
+        ]
+      },
+      {
+        "timestamp": "2026-12-01 23:15",
+        "benches": [
+          {
+            "name": "Slicing time",
+            "unit": "s",
+            "value": 3.43
+          },
+          {
+            "name": "Maximum RAM usage",
+            "unit": "MB",
+            "value": 193.79
           },
           {
             "name": "Print time",
