@@ -1,40 +1,8 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796109823765,
+  "lastUpdate": 1796230240526,
   "repoUrl": "https://github.com/Ultimaker/CuraEngine",
   "entries": {
     "Stress Benchmark": [
-      {
-        "commit": {
-          "author": {
-            "name": "Ultimaker",
-            "username": "Ultimaker"
-          },
-          "committer": {
-            "name": "Ultimaker",
-            "username": "Ultimaker"
-          },
-          "id": "d04672b97f430a6d9424ccb9749948b722cd345a",
-          "message": "[CURA-13023] Merge surface (floor, roof) to skin when relevant settings are equal.",
-          "timestamp": "2026-05-14T08:33:54Z",
-          "url": "https://github.com/Ultimaker/CuraEngine/pull/2333/commits/d04672b97f430a6d9424ccb9749948b722cd345a"
-        },
-        "date": 1779177466530,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "Number of test cases",
-            "value": 61,
-            "unit": "-",
-            "extra": ""
-          },
-          {
-            "name": "General Stress Level",
-            "value": 0,
-            "unit": "%",
-            "extra": "Crashes in: "
-          }
-        ]
-      },
       {
         "commit": {
           "author": {
@@ -7987,6 +7955,38 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/Ultimaker/CuraEngine/pull/2429/commits/2b5d356f120a312d0f6668c0449360d11b79bd31"
         },
         "date": 1796109821835,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Number of test cases",
+            "value": 61,
+            "unit": "-",
+            "extra": ""
+          },
+          {
+            "name": "General Stress Level",
+            "value": 0,
+            "unit": "%",
+            "extra": "Crashes in: "
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Ultimaker",
+            "username": "Ultimaker"
+          },
+          "committer": {
+            "name": "Ultimaker",
+            "username": "Ultimaker"
+          },
+          "id": "c089a4f8fa3f36a7c0023892cc634aecfe05d0d5",
+          "message": "CURA-13217 improve engine communication",
+          "timestamp": "2026-11-24T22:23:08Z",
+          "url": "https://github.com/Ultimaker/CuraEngine/pull/2418/commits/c089a4f8fa3f36a7c0023892cc634aecfe05d0d5"
+        },
+        "date": 1796230238862,
         "tool": "customSmallerIsBetter",
         "benches": [
           {
