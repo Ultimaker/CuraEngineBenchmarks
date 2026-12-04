@@ -3,26 +3,6 @@ window.BENCHMARK_DATA = {
   "entries": {
     "Analysis of GH-16923-0": [
       {
-        "timestamp": "2026-08-15 23:09:28.070938",
-        "benches": [
-          {
-            "name": "Slicing time",
-            "unit": "s",
-            "value": 1.169
-          },
-          {
-            "name": "Print time",
-            "unit": "s",
-            "value": 5851
-          },
-          {
-            "name": "Buffer overflows",
-            "unit": "#",
-            "value": 6750
-          }
-        ]
-      },
-      {
         "timestamp": "2026-08-16 23:09:06.000950",
         "benches": [
           {
@@ -2624,6 +2604,36 @@ window.BENCHMARK_DATA = {
             "name": "GCode file size",
             "unit": "MB",
             "value": 4.99
+          }
+        ]
+      },
+      {
+        "timestamp": "2026-12-03 23:16",
+        "benches": [
+          {
+            "name": "Slicing time",
+            "unit": "s",
+            "value": 1.35
+          },
+          {
+            "name": "Maximum RAM usage",
+            "unit": "MB",
+            "value": 104.89
+          },
+          {
+            "name": "Print time",
+            "unit": "s",
+            "value": 5602
+          },
+          {
+            "name": "Buffer overflows",
+            "unit": "#",
+            "value": 0
+          },
+          {
+            "name": "GCode file size",
+            "unit": "MB",
+            "value": 4.98
           }
         ]
       }
