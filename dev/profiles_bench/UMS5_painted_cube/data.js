@@ -3,26 +3,6 @@ window.BENCHMARK_DATA = {
   "entries": {
     "Analysis of UMS5_painted_cube": [
       {
-        "timestamp": "2026-08-17 00:15:29.465242",
-        "benches": [
-          {
-            "name": "Slicing time",
-            "unit": "s",
-            "value": 0.384
-          },
-          {
-            "name": "Print time",
-            "unit": "s",
-            "value": 3472
-          },
-          {
-            "name": "Buffer overflows",
-            "unit": "#",
-            "value": 3526
-          }
-        ]
-      },
-      {
         "timestamp": "2026-08-18 00:18:52.237438",
         "benches": [
           {
@@ -2624,6 +2604,36 @@ window.BENCHMARK_DATA = {
             "name": "Print time",
             "unit": "s",
             "value": 3445
+          },
+          {
+            "name": "Buffer overflows",
+            "unit": "#",
+            "value": 0
+          },
+          {
+            "name": "GCode file size",
+            "unit": "MB",
+            "value": 1.66
+          }
+        ]
+      },
+      {
+        "timestamp": "2026-12-05 01:24",
+        "benches": [
+          {
+            "name": "Slicing time",
+            "unit": "s",
+            "value": 0.57
+          },
+          {
+            "name": "Maximum RAM usage",
+            "unit": "MB",
+            "value": 90.5
+          },
+          {
+            "name": "Print time",
+            "unit": "s",
+            "value": 3444
           },
           {
             "name": "Buffer overflows",
