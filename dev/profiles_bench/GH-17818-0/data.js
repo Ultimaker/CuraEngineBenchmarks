@@ -3,26 +3,6 @@ window.BENCHMARK_DATA = {
   "entries": {
     "Analysis of GH-17818-0": [
       {
-        "timestamp": "2026-08-17 23:51:23.235233",
-        "benches": [
-          {
-            "name": "Slicing time",
-            "unit": "s",
-            "value": 19.281
-          },
-          {
-            "name": "Print time",
-            "unit": "s",
-            "value": 15024
-          },
-          {
-            "name": "Buffer overflows",
-            "unit": "#",
-            "value": 247267
-          }
-        ]
-      },
-      {
         "timestamp": "2026-08-20 00:02:11.603378",
         "benches": [
           {
@@ -2644,6 +2624,36 @@ window.BENCHMARK_DATA = {
             "name": "GCode file size",
             "unit": "MB",
             "value": 21.21
+          }
+        ]
+      },
+      {
+        "timestamp": "2026-12-05 23:55",
+        "benches": [
+          {
+            "name": "Slicing time",
+            "unit": "s",
+            "value": 22.01
+          },
+          {
+            "name": "Maximum RAM usage",
+            "unit": "MB",
+            "value": 435.14
+          },
+          {
+            "name": "Print time",
+            "unit": "s",
+            "value": 14377
+          },
+          {
+            "name": "Buffer overflows",
+            "unit": "#",
+            "value": 0
+          },
+          {
+            "name": "GCode file size",
+            "unit": "MB",
+            "value": 21.27
           }
         ]
       }
