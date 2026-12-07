@@ -1,40 +1,8 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796304760085,
+  "lastUpdate": 1796657030797,
   "repoUrl": "https://github.com/Ultimaker/CuraEngine",
   "entries": {
     "Stress Benchmark": [
-      {
-        "commit": {
-          "author": {
-            "name": "Ultimaker",
-            "username": "Ultimaker"
-          },
-          "committer": {
-            "name": "Ultimaker",
-            "username": "Ultimaker"
-          },
-          "id": "338258e5c17c971e777a94a22f55165dcc6f404f",
-          "message": "[CURA-13024] Spike: merge thin parts of floor/roof/skin",
-          "timestamp": "2026-05-19T10:55:34Z",
-          "url": "https://github.com/Ultimaker/CuraEngine/pull/2316/commits/338258e5c17c971e777a94a22f55165dcc6f404f"
-        },
-        "date": 1779281319278,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "Number of test cases",
-            "value": 61,
-            "unit": "-",
-            "extra": ""
-          },
-          {
-            "name": "General Stress Level",
-            "value": 0,
-            "unit": "%",
-            "extra": "Crashes in: "
-          }
-        ]
-      },
       {
         "commit": {
           "author": {
@@ -7987,6 +7955,38 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/Ultimaker/CuraEngine/pull/2418/commits/2ee07c26003a2868cca36ba04a3d188119c4fe8b"
         },
         "date": 1796304758507,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Number of test cases",
+            "value": 61,
+            "unit": "-",
+            "extra": ""
+          },
+          {
+            "name": "General Stress Level",
+            "value": 0,
+            "unit": "%",
+            "extra": "Crashes in: "
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Ultimaker",
+            "username": "Ultimaker"
+          },
+          "committer": {
+            "name": "Ultimaker",
+            "username": "Ultimaker"
+          },
+          "id": "29860d1a9583854039c503be6d233bfd4cf09383",
+          "message": "Experimental variable line width filtering",
+          "timestamp": "2026-12-04T04:30:02Z",
+          "url": "https://github.com/Ultimaker/CuraEngine/pull/2432/commits/29860d1a9583854039c503be6d233bfd4cf09383"
+        },
+        "date": 1796657028784,
         "tool": "customSmallerIsBetter",
         "benches": [
           {
