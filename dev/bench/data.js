@@ -1,184 +1,8 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796303812957,
+  "lastUpdate": 1796657760087,
   "repoUrl": "https://github.com/Ultimaker/CuraEngine",
   "entries": {
     "C++ Benchmark": [
-      {
-        "commit": {
-          "author": {
-            "name": "Ultimaker",
-            "username": "Ultimaker"
-          },
-          "committer": {
-            "name": "Ultimaker",
-            "username": "Ultimaker"
-          },
-          "id": "58064fa4958515eed780f80b1678721878c9136f",
-          "message": "CURA-13049 process the end variable replacement in the engine",
-          "timestamp": "2026-05-06T08:00:49Z",
-          "url": "https://github.com/Ultimaker/CuraEngine/pull/2313/commits/58064fa4958515eed780f80b1678721878c9136f"
-        },
-        "date": 1778070054230,
-        "tool": "googlecpp",
-        "benches": [
-          {
-            "name": "InfillTest/Infill_generate_connect/1/400",
-            "value": 0.3429130426890015,
-            "unit": "ms/iter",
-            "extra": "iterations: 2975\ncpu: 0.34286769983193277 ms\nthreads: 1"
-          },
-          {
-            "name": "InfillTest/Infill_generate_connect/0/400",
-            "value": 5.754717744525972,
-            "unit": "ms/iter",
-            "extra": "iterations: 274\ncpu: 5.753168594890512 ms\nthreads: 1"
-          },
-          {
-            "name": "InfillTest/Infill_generate_connect/1/800",
-            "value": 44.5429471999887,
-            "unit": "ms/iter",
-            "extra": "iterations: 30\ncpu: 44.539924500000005 ms\nthreads: 1"
-          },
-          {
-            "name": "InfillTest/Infill_generate_connect/0/800",
-            "value": 148.28111862499327,
-            "unit": "ms/iter",
-            "extra": "iterations: 8\ncpu: 148.26538725000006 ms\nthreads: 1"
-          },
-          {
-            "name": "InfillTest/Infill_generate_connect/1/1200",
-            "value": 431.0411303334452,
-            "unit": "ms/iter",
-            "extra": "iterations: 3\ncpu: 431.0051343333334 ms\nthreads: 1"
-          },
-          {
-            "name": "InfillTest/Infill_generate_connect/0/1200",
-            "value": 754.1508469998917,
-            "unit": "ms/iter",
-            "extra": "iterations: 1\ncpu: 754.1113710000004 ms\nthreads: 1"
-          },
-          {
-            "name": "WallTestFixture/generateWalls/3",
-            "value": 6.114903581699027,
-            "unit": "ms/iter",
-            "extra": "iterations: 153\ncpu: 6.11424826797386 ms\nthreads: 1"
-          },
-          {
-            "name": "WallTestFixture/generateWalls/15",
-            "value": 20.39418914999942,
-            "unit": "ms/iter",
-            "extra": "iterations: 40\ncpu: 20.390893949999978 ms\nthreads: 1"
-          },
-          {
-            "name": "WallTestFixture/generateWalls/9999",
-            "value": 53.35743526666192,
-            "unit": "ms/iter",
-            "extra": "iterations: 15\ncpu: 53.34777880000002 ms\nthreads: 1"
-          },
-          {
-            "name": "WallTestFixture/InsetOrderOptimizer_getRegionOrder/3",
-            "value": 0.010351118882583924,
-            "unit": "ms/iter",
-            "extra": "iterations: 66940\ncpu: 0.010350117403645052 ms\nthreads: 1"
-          },
-          {
-            "name": "WallTestFixture/InsetOrderOptimizer_getRegionOrder/15",
-            "value": 0.054971968583096636,
-            "unit": "ms/iter",
-            "extra": "iterations: 12732\ncpu: 0.054969204445491686 ms\nthreads: 1"
-          },
-          {
-            "name": "WallTestFixture/InsetOrderOptimizer_getRegionOrder/9999",
-            "value": 0.16545900711567046,
-            "unit": "ms/iter",
-            "extra": "iterations: 4216\ncpu: 0.165439938092979 ms\nthreads: 1"
-          },
-          {
-            "name": "WallTestFixture/InsetOrderOptimizer_getInsetOrder/3",
-            "value": 0.0010054876736465504,
-            "unit": "ms/iter",
-            "extra": "iterations: 694731\ncpu: 0.0010054328394731207 ms\nthreads: 1"
-          },
-          {
-            "name": "WallTestFixture/InsetOrderOptimizer_getInsetOrder/15",
-            "value": 0.0052958470999942015,
-            "unit": "ms/iter",
-            "extra": "iterations: 134310\ncpu: 0.005295705904251349 ms\nthreads: 1"
-          },
-          {
-            "name": "WallTestFixture/InsetOrderOptimizer_getInsetOrder/9999",
-            "value": 0.011233830221179106,
-            "unit": "ms/iter",
-            "extra": "iterations: 62711\ncpu: 0.011232882125942844 ms\nthreads: 1"
-          },
-          {
-            "name": "HolesWallTestFixture/generateWalls/3",
-            "value": 5.228184889997465,
-            "unit": "ms/iter",
-            "extra": "iterations: 100\ncpu: 5.227840189999995 ms\nthreads: 1"
-          },
-          {
-            "name": "HolesWallTestFixture/generateWalls/15",
-            "value": 16.052945807692033,
-            "unit": "ms/iter",
-            "extra": "iterations: 52\ncpu: 16.05192561538465 ms\nthreads: 1"
-          },
-          {
-            "name": "HolesWallTestFixture/generateWalls/9999",
-            "value": 131.08526616671648,
-            "unit": "ms/iter",
-            "extra": "iterations: 6\ncpu: 131.07870166666657 ms\nthreads: 1"
-          },
-          {
-            "name": "HolesWallTestFixture/InsetOrderOptimizer_getRegionOrder/3",
-            "value": 0.004295273037394929,
-            "unit": "ms/iter",
-            "extra": "iterations: 162692\ncpu: 0.004294975438251415 ms\nthreads: 1"
-          },
-          {
-            "name": "HolesWallTestFixture/InsetOrderOptimizer_getRegionOrder/15",
-            "value": 0.02243587486093852,
-            "unit": "ms/iter",
-            "extra": "iterations: 31461\ncpu: 0.022432760020342647 ms\nthreads: 1"
-          },
-          {
-            "name": "HolesWallTestFixture/InsetOrderOptimizer_getRegionOrder/9999",
-            "value": 0.2688541639534646,
-            "unit": "ms/iter",
-            "extra": "iterations: 2580\ncpu: 0.2688287918604654 ms\nthreads: 1"
-          },
-          {
-            "name": "HolesWallTestFixture/InsetOrderOptimizer_getInsetOrder/3",
-            "value": 0.00024812628333433515,
-            "unit": "ms/iter",
-            "extra": "iterations: 2837920\ncpu: 0.00024810847310706376 ms\nthreads: 1"
-          },
-          {
-            "name": "HolesWallTestFixture/InsetOrderOptimizer_getInsetOrder/15",
-            "value": 0.0010128738974716546,
-            "unit": "ms/iter",
-            "extra": "iterations: 692159\ncpu: 0.0010128060980208276 ms\nthreads: 1"
-          },
-          {
-            "name": "HolesWallTestFixture/InsetOrderOptimizer_getInsetOrder/9999",
-            "value": 0.010582098773330786,
-            "unit": "ms/iter",
-            "extra": "iterations: 64076\ncpu: 0.01058164737187093 ms\nthreads: 1"
-          },
-          {
-            "name": "SimplifyTestFixture/simplify_local",
-            "value": 1.2472195294192765,
-            "unit": "ns/iter",
-            "extra": "iterations: 560575523\ncpu: 1.247116344393081 ns\nthreads: 1"
-          },
-          {
-            "name": "SimplifyTestFixture/simplify_slot_noplugin",
-            "value": 3.741226805246729,
-            "unit": "ns/iter",
-            "extra": "iterations: 187289727\ncpu: 3.7411637051507936 ns\nthreads: 1"
-          }
-        ]
-      },
       {
         "commit": {
           "author": {
@@ -46634,6 +46458,212 @@ window.BENCHMARK_DATA = {
             "value": 0.0077744974912472686,
             "unit": "ms/iter",
             "extra": "iterations: 92277\ncpu: 0.007773810353609196 ms\nthreads: 1"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Ultimaker",
+            "username": "Ultimaker"
+          },
+          "committer": {
+            "name": "Ultimaker",
+            "username": "Ultimaker"
+          },
+          "id": "29860d1a9583854039c503be6d233bfd4cf09383",
+          "message": "Experimental variable line width filtering",
+          "timestamp": "2026-12-04T04:30:02Z",
+          "url": "https://github.com/Ultimaker/CuraEngine/pull/2432/commits/29860d1a9583854039c503be6d233bfd4cf09383"
+        },
+        "date": 1796657757675,
+        "tool": "googlecpp",
+        "benches": [
+          {
+            "name": "InfillTest/Infill_generate_connect/1/400",
+            "value": 0.33514858295079575,
+            "unit": "ms/iter",
+            "extra": "iterations: 3050\ncpu: 0.33511309114754095 ms\nthreads: 1"
+          },
+          {
+            "name": "InfillTest/Infill_generate_connect/0/400",
+            "value": 5.893918936329029,
+            "unit": "ms/iter",
+            "extra": "iterations: 267\ncpu: 5.891520561797753 ms\nthreads: 1"
+          },
+          {
+            "name": "InfillTest/Infill_generate_connect/1/800",
+            "value": 49.112198793111396,
+            "unit": "ms/iter",
+            "extra": "iterations: 29\ncpu: 49.10033900000001 ms\nthreads: 1"
+          },
+          {
+            "name": "InfillTest/Infill_generate_connect/0/800",
+            "value": 154.21380662502315,
+            "unit": "ms/iter",
+            "extra": "iterations: 8\ncpu: 154.17859787499998 ms\nthreads: 1"
+          },
+          {
+            "name": "InfillTest/Infill_generate_connect/1/1200",
+            "value": 430.9916189999967,
+            "unit": "ms/iter",
+            "extra": "iterations: 3\ncpu: 430.88001366666646 ms\nthreads: 1"
+          },
+          {
+            "name": "InfillTest/Infill_generate_connect/0/1200",
+            "value": 715.1581120001538,
+            "unit": "ms/iter",
+            "extra": "iterations: 1\ncpu: 714.4535399999992 ms\nthreads: 1"
+          },
+          {
+            "name": "IntersectionsTestFixture/IntersectionsTestFixture_WorstCase/100000",
+            "value": 1.1417794330064484,
+            "unit": "ms/iter",
+            "extra": "iterations: 612\ncpu: 1.1415943366013055 ms\nthreads: 1"
+          },
+          {
+            "name": "IntersectionsTestFixture/IntersectionsTestFixture_WorstCase/10000",
+            "value": 0.11381986050671634,
+            "unit": "ms/iter",
+            "extra": "iterations: 6158\ncpu: 0.1137787409873335 ms\nthreads: 1"
+          },
+          {
+            "name": "IntersectionsTestFixture/IntersectionsTestFixture_WorstCase/1000",
+            "value": 0.011416257783632068,
+            "unit": "ms/iter",
+            "extra": "iterations: 61443\ncpu: 0.011410967709910003 ms\nthreads: 1"
+          },
+          {
+            "name": "IntersectionsTestFixture/IntersectionsTestFixture_WorstCase/100",
+            "value": 0.0011492376959742617,
+            "unit": "ms/iter",
+            "extra": "iterations: 609455\ncpu: 0.0011492079021420767 ms\nthreads: 1"
+          },
+          {
+            "name": "IntersectionsTestFixture/IntersectionsTestFixture_WorstCase/10",
+            "value": 0.0001304322807470587,
+            "unit": "ms/iter",
+            "extra": "iterations: 5341605\ncpu: 0.00013039080332596651 ms\nthreads: 1"
+          },
+          {
+            "name": "SimplifyTestFixture/simplify_local",
+            "value": 1.196770902969011,
+            "unit": "ns/iter",
+            "extra": "iterations: 586104283\ncpu: 1.1964310726594698 ns\nthreads: 1"
+          },
+          {
+            "name": "SimplifyTestFixture/simplify_slot_noplugin",
+            "value": 4.248609104744319,
+            "unit": "ns/iter",
+            "extra": "iterations: 165151904\ncpu: 4.248325844308757 ns\nthreads: 1"
+          },
+          {
+            "name": "WallTestFixture/generateWalls/3",
+            "value": 6.3771798979582766,
+            "unit": "ms/iter",
+            "extra": "iterations: 147\ncpu: 6.37623765986395 ms\nthreads: 1"
+          },
+          {
+            "name": "WallTestFixture/generateWalls/15",
+            "value": 20.75963669230054,
+            "unit": "ms/iter",
+            "extra": "iterations: 39\ncpu: 20.75418351282046 ms\nthreads: 1"
+          },
+          {
+            "name": "WallTestFixture/generateWalls/9999",
+            "value": 54.90349885712931,
+            "unit": "ms/iter",
+            "extra": "iterations: 14\ncpu: 54.898798214285954 ms\nthreads: 1"
+          },
+          {
+            "name": "WallTestFixture/InsetOrderOptimizer_getRegionOrder/3",
+            "value": 0.010633411712711458,
+            "unit": "ms/iter",
+            "extra": "iterations: 65621\ncpu: 0.010632169457947862 ms\nthreads: 1"
+          },
+          {
+            "name": "WallTestFixture/InsetOrderOptimizer_getRegionOrder/15",
+            "value": 0.05616394651811427,
+            "unit": "ms/iter",
+            "extra": "iterations: 12565\ncpu: 0.05616188587345795 ms\nthreads: 1"
+          },
+          {
+            "name": "WallTestFixture/InsetOrderOptimizer_getRegionOrder/9999",
+            "value": 0.17568595077788268,
+            "unit": "ms/iter",
+            "extra": "iterations: 3921\ncpu: 0.17566929278245325 ms\nthreads: 1"
+          },
+          {
+            "name": "WallTestFixture/InsetOrderOptimizer_getInsetOrder/3",
+            "value": 0.001036073509810091,
+            "unit": "ms/iter",
+            "extra": "iterations: 687228\ncpu: 0.001036028270093768 ms\nthreads: 1"
+          },
+          {
+            "name": "WallTestFixture/InsetOrderOptimizer_getInsetOrder/15",
+            "value": 0.005448808128244677,
+            "unit": "ms/iter",
+            "extra": "iterations: 130311\ncpu: 0.005448388616463695 ms\nthreads: 1"
+          },
+          {
+            "name": "WallTestFixture/InsetOrderOptimizer_getInsetOrder/9999",
+            "value": 0.011705549463848216,
+            "unit": "ms/iter",
+            "extra": "iterations: 59498\ncpu: 0.011704784665030747 ms\nthreads: 1"
+          },
+          {
+            "name": "HolesWallTestFixture/generateWalls/3",
+            "value": 5.209848920003424,
+            "unit": "ms/iter",
+            "extra": "iterations: 100\ncpu: 5.209254879999996 ms\nthreads: 1"
+          },
+          {
+            "name": "HolesWallTestFixture/generateWalls/15",
+            "value": 15.93357216981256,
+            "unit": "ms/iter",
+            "extra": "iterations: 53\ncpu: 15.9327400566038 ms\nthreads: 1"
+          },
+          {
+            "name": "HolesWallTestFixture/generateWalls/9999",
+            "value": 131.0737324999991,
+            "unit": "ms/iter",
+            "extra": "iterations: 6\ncpu: 131.0573358333329 ms\nthreads: 1"
+          },
+          {
+            "name": "HolesWallTestFixture/InsetOrderOptimizer_getRegionOrder/3",
+            "value": 0.004561263496685114,
+            "unit": "ms/iter",
+            "extra": "iterations: 153797\ncpu: 0.004560966273724443 ms\nthreads: 1"
+          },
+          {
+            "name": "HolesWallTestFixture/InsetOrderOptimizer_getRegionOrder/15",
+            "value": 0.023923280063183224,
+            "unit": "ms/iter",
+            "extra": "iterations: 30386\ncpu: 0.023921891923912378 ms\nthreads: 1"
+          },
+          {
+            "name": "HolesWallTestFixture/InsetOrderOptimizer_getRegionOrder/9999",
+            "value": 0.2817056312848777,
+            "unit": "ms/iter",
+            "extra": "iterations: 2506\ncpu: 0.2816910091779721 ms\nthreads: 1"
+          },
+          {
+            "name": "HolesWallTestFixture/InsetOrderOptimizer_getInsetOrder/3",
+            "value": 0.00025274730654410775,
+            "unit": "ms/iter",
+            "extra": "iterations: 2759466\ncpu: 0.00025271623132881504 ms\nthreads: 1"
+          },
+          {
+            "name": "HolesWallTestFixture/InsetOrderOptimizer_getInsetOrder/15",
+            "value": 0.0010252273391322608,
+            "unit": "ms/iter",
+            "extra": "iterations: 680402\ncpu: 0.0010251419234511316 ms\nthreads: 1"
+          },
+          {
+            "name": "HolesWallTestFixture/InsetOrderOptimizer_getInsetOrder/9999",
+            "value": 0.01117863544505874,
+            "unit": "ms/iter",
+            "extra": "iterations: 61261\ncpu: 0.011177115620051992 ms\nthreads: 1"
           }
         ]
       }
