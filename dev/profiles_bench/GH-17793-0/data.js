@@ -3,26 +3,6 @@ window.BENCHMARK_DATA = {
   "entries": {
     "Analysis of GH-17793-0": [
       {
-        "timestamp": "2026-08-21 00:02:39.665766",
-        "benches": [
-          {
-            "name": "Slicing time",
-            "unit": "s",
-            "value": 19.051
-          },
-          {
-            "name": "Print time",
-            "unit": "s",
-            "value": 26962
-          },
-          {
-            "name": "Buffer overflows",
-            "unit": "#",
-            "value": 60598
-          }
-        ]
-      },
-      {
         "timestamp": "2026-08-21 23:59:40.067745",
         "benches": [
           {
@@ -2649,6 +2629,36 @@ window.BENCHMARK_DATA = {
             "name": "Maximum RAM usage",
             "unit": "MB",
             "value": 306.76
+          },
+          {
+            "name": "Print time",
+            "unit": "s",
+            "value": 26894
+          },
+          {
+            "name": "Buffer overflows",
+            "unit": "#",
+            "value": 0
+          },
+          {
+            "name": "GCode file size",
+            "unit": "MB",
+            "value": 16.21
+          }
+        ]
+      },
+      {
+        "timestamp": "2026-12-07 23:53",
+        "benches": [
+          {
+            "name": "Slicing time",
+            "unit": "s",
+            "value": 18.91
+          },
+          {
+            "name": "Maximum RAM usage",
+            "unit": "MB",
+            "value": 302.05
           },
           {
             "name": "Print time",

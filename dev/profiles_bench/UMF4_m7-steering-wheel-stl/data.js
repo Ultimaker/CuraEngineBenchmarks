@@ -3,26 +3,6 @@ window.BENCHMARK_DATA = {
   "entries": {
     "Analysis of UMF4_m7-steering-wheel-stl": [
       {
-        "timestamp": "2026-08-21 00:35:34.956306",
-        "benches": [
-          {
-            "name": "Slicing time",
-            "unit": "s",
-            "value": 393.147
-          },
-          {
-            "name": "Print time",
-            "unit": "s",
-            "value": 69223
-          },
-          {
-            "name": "Buffer overflows",
-            "unit": "#",
-            "value": 537702
-          }
-        ]
-      },
-      {
         "timestamp": "2026-08-22 00:32:25.021706",
         "benches": [
           {
@@ -2659,6 +2639,36 @@ window.BENCHMARK_DATA = {
             "name": "Buffer overflows",
             "unit": "#",
             "value": 8042
+          },
+          {
+            "name": "GCode file size",
+            "unit": "MB",
+            "value": 61.33
+          }
+        ]
+      },
+      {
+        "timestamp": "2026-12-08 00:34",
+        "benches": [
+          {
+            "name": "Slicing time",
+            "unit": "s",
+            "value": 313.63
+          },
+          {
+            "name": "Maximum RAM usage",
+            "unit": "MB",
+            "value": 1085.73
+          },
+          {
+            "name": "Print time",
+            "unit": "s",
+            "value": 68320
+          },
+          {
+            "name": "Buffer overflows",
+            "unit": "#",
+            "value": 8018
           },
           {
             "name": "GCode file size",
