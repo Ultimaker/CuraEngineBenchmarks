@@ -1,40 +1,8 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796811219250,
+  "lastUpdate": 1796813047616,
   "repoUrl": "https://github.com/Ultimaker/CuraEngine",
   "entries": {
     "Stress Benchmark": [
-      {
-        "commit": {
-          "author": {
-            "name": "Ultimaker",
-            "username": "Ultimaker"
-          },
-          "committer": {
-            "name": "Ultimaker",
-            "username": "Ultimaker"
-          },
-          "id": "4b9f8cb7c66b6831fbb2985d0110e4db042934eb",
-          "message": "CURA-12446 top bottom wall count v3",
-          "timestamp": "2026-06-01T08:55:36Z",
-          "url": "https://github.com/Ultimaker/CuraEngine/pull/2334/commits/4b9f8cb7c66b6831fbb2985d0110e4db042934eb"
-        },
-        "date": 1780318381583,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "Number of test cases",
-            "value": 61,
-            "unit": "-",
-            "extra": ""
-          },
-          {
-            "name": "General Stress Level",
-            "value": 0,
-            "unit": "%",
-            "extra": "Crashes in: "
-          }
-        ]
-      },
       {
         "commit": {
           "author": {
@@ -7987,6 +7955,38 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/Ultimaker/CuraEngine/pull/2434/commits/f0d9553394d5ed08a411e0267ad2f04f3fd04413"
         },
         "date": 1796811217057,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Number of test cases",
+            "value": 61,
+            "unit": "-",
+            "extra": ""
+          },
+          {
+            "name": "General Stress Level",
+            "value": 0,
+            "unit": "%",
+            "extra": "Crashes in: "
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Ultimaker",
+            "username": "Ultimaker"
+          },
+          "committer": {
+            "name": "Ultimaker",
+            "username": "Ultimaker"
+          },
+          "id": "27ef83b45a7146ac19476f0747cb5a8a215cf874",
+          "message": "CURA-13428: grant id-token: write for WIF Conan authentication",
+          "timestamp": "2026-12-08T05:53:13Z",
+          "url": "https://github.com/Ultimaker/CuraEngine/pull/2434/commits/27ef83b45a7146ac19476f0747cb5a8a215cf874"
+        },
+        "date": 1796813045511,
         "tool": "customSmallerIsBetter",
         "benches": [
           {
