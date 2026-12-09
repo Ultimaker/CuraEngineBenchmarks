@@ -1621,6 +1621,36 @@ window.BENCHMARK_DATA = {
             "value": 176.98
           }
         ]
+      },
+      {
+        "timestamp": "2026-12-09 00:28",
+        "benches": [
+          {
+            "name": "Slicing time",
+            "unit": "s",
+            "value": 186.12
+          },
+          {
+            "name": "Maximum RAM usage",
+            "unit": "MB",
+            "value": 3428.73
+          },
+          {
+            "name": "Print time",
+            "unit": "s",
+            "value": 109249
+          },
+          {
+            "name": "Buffer overflows",
+            "unit": "#",
+            "value": 197909
+          },
+          {
+            "name": "GCode file size",
+            "unit": "MB",
+            "value": 177.61
+          }
+        ]
       }
     ]
   }
