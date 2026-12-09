@@ -2638,36 +2638,6 @@ window.BENCHMARK_DATA = {
         ]
       },
       {
-        "timestamp": "2026-12-08 16:26",
-        "benches": [
-          {
-            "name": "Slicing time",
-            "unit": "s",
-            "value": 0.48
-          },
-          {
-            "name": "Maximum RAM usage",
-            "unit": "MB",
-            "value": 67.91
-          },
-          {
-            "name": "Print time",
-            "unit": "s",
-            "value": 6138
-          },
-          {
-            "name": "Buffer overflows",
-            "unit": "#",
-            "value": 0
-          },
-          {
-            "name": "GCode file size",
-            "unit": "MB",
-            "value": 2.01
-          }
-        ]
-      },
-      {
         "timestamp": "2026-12-08 23:38",
         "benches": [
           {
