@@ -3,26 +3,6 @@ window.BENCHMARK_DATA = {
   "entries": {
     "Analysis of UMMXL_arrow": [
       {
-        "timestamp": "2026-08-24 00:31:09.343989",
-        "benches": [
-          {
-            "name": "Slicing time",
-            "unit": "s",
-            "value": 0.09
-          },
-          {
-            "name": "Print time",
-            "unit": "s",
-            "value": 5143
-          },
-          {
-            "name": "Buffer overflows",
-            "unit": "#",
-            "value": 4
-          }
-        ]
-      },
-      {
         "timestamp": "2026-08-25 00:36:16.826747",
         "benches": [
           {
@@ -2679,6 +2659,36 @@ window.BENCHMARK_DATA = {
             "name": "Maximum RAM usage",
             "unit": "MB",
             "value": 25.38
+          },
+          {
+            "name": "Print time",
+            "unit": "s",
+            "value": 5140
+          },
+          {
+            "name": "Buffer overflows",
+            "unit": "#",
+            "value": 0
+          },
+          {
+            "name": "GCode file size",
+            "unit": "MB",
+            "value": 0.74
+          }
+        ]
+      },
+      {
+        "timestamp": "2026-12-11 00:40",
+        "benches": [
+          {
+            "name": "Slicing time",
+            "unit": "s",
+            "value": 0.07
+          },
+          {
+            "name": "Maximum RAM usage",
+            "unit": "MB",
+            "value": 25.66
           },
           {
             "name": "Print time",

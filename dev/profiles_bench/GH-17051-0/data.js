@@ -3,26 +3,6 @@ window.BENCHMARK_DATA = {
   "entries": {
     "Analysis of GH-17051-0": [
       {
-        "timestamp": "2026-08-23 23:16:54.040763",
-        "benches": [
-          {
-            "name": "Slicing time",
-            "unit": "s",
-            "value": 16.045
-          },
-          {
-            "name": "Print time",
-            "unit": "s",
-            "value": 26732
-          },
-          {
-            "name": "Buffer overflows",
-            "unit": "#",
-            "value": 1932638
-          }
-        ]
-      },
-      {
         "timestamp": "2026-08-24 23:20:53.989764",
         "benches": [
           {
@@ -2694,6 +2674,36 @@ window.BENCHMARK_DATA = {
             "name": "GCode file size",
             "unit": "MB",
             "value": 68.99
+          }
+        ]
+      },
+      {
+        "timestamp": "2026-12-10 23:22",
+        "benches": [
+          {
+            "name": "Slicing time",
+            "unit": "s",
+            "value": 16.78
+          },
+          {
+            "name": "Maximum RAM usage",
+            "unit": "MB",
+            "value": 466.94
+          },
+          {
+            "name": "Print time",
+            "unit": "s",
+            "value": 26722
+          },
+          {
+            "name": "Buffer overflows",
+            "unit": "#",
+            "value": 1318
+          },
+          {
+            "name": "GCode file size",
+            "unit": "MB",
+            "value": 69.02
           }
         ]
       }
