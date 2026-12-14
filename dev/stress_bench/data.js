@@ -1,40 +1,8 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796813932176,
-  "repoUrl": "https://github.com/Ultimaker/CuraEngine-unimotion",
+  "lastUpdate": 1797264613199,
+  "repoUrl": "https://github.com/Ultimaker/CuraEngine",
   "entries": {
     "Stress Benchmark": [
-      {
-        "commit": {
-          "author": {
-            "name": "Ultimaker",
-            "username": "Ultimaker"
-          },
-          "committer": {
-            "name": "Ultimaker",
-            "username": "Ultimaker"
-          },
-          "id": "728444d0d05d28cc75a751b1786ac4213aac639c",
-          "message": "CURA-12446 top bottom wall count v3",
-          "timestamp": "2026-06-01T08:55:36Z",
-          "url": "https://github.com/Ultimaker/CuraEngine/pull/2334/commits/728444d0d05d28cc75a751b1786ac4213aac639c"
-        },
-        "date": 1780391414523,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "Number of test cases",
-            "value": 61,
-            "unit": "-",
-            "extra": ""
-          },
-          {
-            "name": "General Stress Level",
-            "value": 0,
-            "unit": "%",
-            "extra": "Crashes in: "
-          }
-        ]
-      },
       {
         "commit": {
           "author": {
@@ -7987,6 +7955,38 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/Ultimaker/CuraEngine-unimotion/pull/4/commits/61cf04358b358fde0cd542f519b7e20182366edd"
         },
         "date": 1796813930153,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Number of test cases",
+            "value": 61,
+            "unit": "-",
+            "extra": ""
+          },
+          {
+            "name": "General Stress Level",
+            "value": 0,
+            "unit": "%",
+            "extra": "Crashes in: "
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Ultimaker",
+            "username": "Ultimaker"
+          },
+          "committer": {
+            "name": "Ultimaker",
+            "username": "Ultimaker"
+          },
+          "id": "4e5627ba21bdd932ddf6d0496a9a09cf63997e84",
+          "message": "CURA-13217 improve engine communication",
+          "timestamp": "2026-12-11T17:46:53Z",
+          "url": "https://github.com/Ultimaker/CuraEngine/pull/2418/commits/4e5627ba21bdd932ddf6d0496a9a09cf63997e84"
+        },
+        "date": 1797264611669,
         "tool": "customSmallerIsBetter",
         "benches": [
           {
