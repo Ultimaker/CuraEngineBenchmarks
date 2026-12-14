@@ -1,40 +1,8 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797264613199,
+  "lastUpdate": 1797265526188,
   "repoUrl": "https://github.com/Ultimaker/CuraEngine",
   "entries": {
     "Stress Benchmark": [
-      {
-        "commit": {
-          "author": {
-            "name": "Ultimaker",
-            "username": "Ultimaker"
-          },
-          "committer": {
-            "name": "Ultimaker",
-            "username": "Ultimaker"
-          },
-          "id": "871c0dbe97ed80b4a59c298f3211d5d245fcfa8a",
-          "message": "[CURA-12580, CURA-13056] (Show possible) support placement (painting).",
-          "timestamp": "2026-06-03T11:48:49Z",
-          "url": "https://github.com/Ultimaker/CuraEngine/pull/2337/commits/871c0dbe97ed80b4a59c298f3211d5d245fcfa8a"
-        },
-        "date": 1780493393271,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "Number of test cases",
-            "value": 61,
-            "unit": "-",
-            "extra": ""
-          },
-          {
-            "name": "General Stress Level",
-            "value": 0,
-            "unit": "%",
-            "extra": "Crashes in: "
-          }
-        ]
-      },
       {
         "commit": {
           "author": {
@@ -7987,6 +7955,38 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/Ultimaker/CuraEngine/pull/2418/commits/4e5627ba21bdd932ddf6d0496a9a09cf63997e84"
         },
         "date": 1797264611669,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Number of test cases",
+            "value": 61,
+            "unit": "-",
+            "extra": ""
+          },
+          {
+            "name": "General Stress Level",
+            "value": 0,
+            "unit": "%",
+            "extra": "Crashes in: "
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Ultimaker",
+            "username": "Ultimaker"
+          },
+          "committer": {
+            "name": "Ultimaker",
+            "username": "Ultimaker"
+          },
+          "id": "281c33b78df5507e0e1f349a79314a467ef4018f",
+          "message": "CURA-13217 improve engine communication",
+          "timestamp": "2026-12-11T17:46:53Z",
+          "url": "https://github.com/Ultimaker/CuraEngine/pull/2418/commits/281c33b78df5507e0e1f349a79314a467ef4018f"
+        },
+        "date": 1797265524408,
         "tool": "customSmallerIsBetter",
         "benches": [
           {
