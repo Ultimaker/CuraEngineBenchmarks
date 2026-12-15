@@ -3,26 +3,6 @@ window.BENCHMARK_DATA = {
   "entries": {
     "Analysis of GH-19780-0": [
       {
-        "timestamp": "2026-08-28 03:18:59.936418",
-        "benches": [
-          {
-            "name": "Slicing time",
-            "unit": "s",
-            "value": 1.161
-          },
-          {
-            "name": "Print time",
-            "unit": "s",
-            "value": 22226
-          },
-          {
-            "name": "Buffer overflows",
-            "unit": "#",
-            "value": 0
-          }
-        ]
-      },
-      {
         "timestamp": "2026-08-29 01:19:38.505533",
         "benches": [
           {
@@ -2734,6 +2714,36 @@ window.BENCHMARK_DATA = {
             "name": "GCode file size",
             "unit": "MB",
             "value": 4.57
+          }
+        ]
+      },
+      {
+        "timestamp": "2026-12-15 00:11",
+        "benches": [
+          {
+            "name": "Slicing time",
+            "unit": "s",
+            "value": 1.19
+          },
+          {
+            "name": "Maximum RAM usage",
+            "unit": "MB",
+            "value": 104.13
+          },
+          {
+            "name": "Print time",
+            "unit": "s",
+            "value": 21254
+          },
+          {
+            "name": "Buffer overflows",
+            "unit": "#",
+            "value": 0
+          },
+          {
+            "name": "GCode file size",
+            "unit": "MB",
+            "value": 4.6
           }
         ]
       }
