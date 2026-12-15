@@ -1,40 +1,8 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797265526188,
+  "lastUpdate": 1797349767395,
   "repoUrl": "https://github.com/Ultimaker/CuraEngine",
   "entries": {
     "Stress Benchmark": [
-      {
-        "commit": {
-          "author": {
-            "name": "Ultimaker",
-            "username": "Ultimaker"
-          },
-          "committer": {
-            "name": "Ultimaker",
-            "username": "Ultimaker"
-          },
-          "id": "90efc359c1973360af17219eb91503917226a25e",
-          "message": "[CURA-12580, CURA-13056] Support painting",
-          "timestamp": "2026-06-03T11:48:49Z",
-          "url": "https://github.com/Ultimaker/CuraEngine/pull/2337/commits/90efc359c1973360af17219eb91503917226a25e"
-        },
-        "date": 1780497494150,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "Number of test cases",
-            "value": 61,
-            "unit": "-",
-            "extra": ""
-          },
-          {
-            "name": "General Stress Level",
-            "value": 0,
-            "unit": "%",
-            "extra": "Crashes in: "
-          }
-        ]
-      },
       {
         "commit": {
           "author": {
@@ -7987,6 +7955,38 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/Ultimaker/CuraEngine/pull/2418/commits/281c33b78df5507e0e1f349a79314a467ef4018f"
         },
         "date": 1797265524408,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Number of test cases",
+            "value": 61,
+            "unit": "-",
+            "extra": ""
+          },
+          {
+            "name": "General Stress Level",
+            "value": 0,
+            "unit": "%",
+            "extra": "Crashes in: "
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Ultimaker",
+            "username": "Ultimaker"
+          },
+          "committer": {
+            "name": "Ultimaker",
+            "username": "Ultimaker"
+          },
+          "id": "f0cb677851797cfd1dda77247929feabd8ed0f23",
+          "message": "CURA-13431 make arcus faster",
+          "timestamp": "2026-12-11T17:46:53Z",
+          "url": "https://github.com/Ultimaker/CuraEngine/pull/2435/commits/f0cb677851797cfd1dda77247929feabd8ed0f23"
+        },
+        "date": 1797349765350,
         "tool": "customSmallerIsBetter",
         "benches": [
           {
